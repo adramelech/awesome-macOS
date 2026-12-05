@@ -263,6 +263,7 @@
 ### Terminal
 
 - [iTerm 2](https://www.iterm2.com/) - A terminal emulator. [![Open-Source Software][OSS Icon]](https://github.com/gnachman/iTerm2) ![Freeware][Freeware Icon]
+- [MyXterm](https://myxterm.org) - SSH client and connection manager with tabbed SSH, Telnet and serial terminals, an SFTP panel, tunnels and built-in RDP and VNC tabs. [![Open-Source Software][OSS Icon]](https://github.com/adramelech/MyXterm) ![Freeware][Freeware Icon]
 
 
 ### Utilities
